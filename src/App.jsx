@@ -149,6 +149,7 @@ export default function App() {
         <div className="bg-gray-100 py-12">
           <div className="max-w-4xl mx-auto px-8 text-center text-gray-500 text-sm">
             <p>CourtShare — Making tennis accessible, one lesson at a time.</p>
+            <p className="mt-2">Created by Jay Thakkar</p>
           </div>
         </div>
       </div>
